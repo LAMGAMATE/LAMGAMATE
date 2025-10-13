@@ -8,10 +8,6 @@ Je travaille régulièrement sur des projets pour améliorer mes compétences et
 
 ---
 
-(https://c.tenor.com/I6kN-6X7nhAAAAAd/cat-playing.gif)
-
----
-
 ## 📈 Statistiques GitHub
 
 ![Statistiques GitHub](https://github-readme-stats.vercel.app/api?username=LAMGAMATE&show_icons=true&theme=radical&count_private=true)
