@@ -8,13 +8,7 @@ Je travaille régulièrement sur des projets pour améliorer mes compétences et
 
 ---
 
-## 💼 Compétences
-
-- 💻 **Langages de programmation** : JavaScript, Python, C++, Bash
-- 🌐 **Développement web** : HTML5, CSS3, React, Node.js, Express
-- 🛢️ **Bases de données** : MongoDB, MySQL, PostgreSQL
-- 🛠️ **Outils** : Git, GitHub, VS Code, Linux, Docker
-- 🎨 **Design** : Figma, Canva
+![Chat qui joue](https://c.tenor.com/I6kN-6X7nhAAAAAd/cat-playing.gif)
 
 ---
 
