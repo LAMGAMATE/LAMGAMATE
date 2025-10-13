@@ -1,6 +1,6 @@
 # Salut 👋 Je suis LAMGAMATE
 
-![Compteur de visites](https://visitor-badge.glitch.me/badge?page_id=LAMGAMATE.LAMGAMATE)
+![Compteur de visites](https://komarev.com/ghpvc/?username=LAMGAMATE&label=Visiteurs&color=blue)
 
 Bienvenue sur mon profil GitHub !  
 Je suis un passionné de technologie, autodidacte et toujours curieux d'apprendre de nouvelles choses.  
