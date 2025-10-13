@@ -1,16 +1,29 @@
-## Hi there 👋
+# Salut 👋 Je suis LAMGAMATE
 
-<!--
-**LAMGAMATE/LAMGAMATE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Compteur de visites](https://visitor-badge.glitch.me/badge?page_id=LAMGAMATE.LAMGAMATE)
 
-Here are some ideas to get you started:
+Bienvenue sur mon profil GitHub !  
+Je suis un passionné de technologie, autodidacte et toujours curieux d'apprendre de nouvelles choses.  
+Je travaille régulièrement sur des projets pour améliorer mes compétences et explorer différents domaines du développement.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 💼 Compétences
+
+- 💻 **Langages de programmation** : JavaScript, Python, C++, Bash
+- 🌐 **Développement web** : HTML5, CSS3, React, Node.js, Express
+- 🛢️ **Bases de données** : MongoDB, MySQL, PostgreSQL
+- 🛠️ **Outils** : Git, GitHub, VS Code, Linux, Docker
+- 🎨 **Design** : Figma, Canva
+
+---
+
+## 📈 Statistiques GitHub
+
+![Statistiques GitHub](https://github-readme-stats.vercel.app/api?username=LAMGAMATE&show_icons=true&theme=radical&count_private=true)
+
+![Langages principaux](https://github-readme-stats.vercel.app/api/top-langs/?username=LAMGAMATE&layout=compact&theme=radical)
+
+---
+
+> 🕒 Mis à jour en : Octobre 2025
