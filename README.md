@@ -8,7 +8,7 @@ Je travaille régulièrement sur des projets pour améliorer mes compétences et
 
 ---
 
-![Chat qui joue](https://i.pinimg.com/originals/f7/87/fc/f787fc217b80611353f95debd090d993.gif)
+![Chat qui joue](https://media.tenor.com/_WZy7E7hoTcAAAAM/cat-smile.gif)
 
 ---
 
