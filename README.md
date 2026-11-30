@@ -1,4 +1,4 @@
-# Salut 👋 Je suis LAMGAMATE
+# Salut 👋 Je suis SALAH EDDINE LAMGAMATE
 
 ![Compteur de visites](https://komarev.com/ghpvc/?username=LAMGAMATE&label=Visiteurs&color=blue)
 
