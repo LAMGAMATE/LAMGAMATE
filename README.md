@@ -2,9 +2,13 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:6366F1,100:A855F7&height=230&section=header&text=SALAH%20EDDINE%20LAMGAMATE&fontSize=40&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Curious%20Builder%20%7C%20Lifelong%20Learner&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Salah Eddine Lamgamate — Full-Stack Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:6366F1,100:A855F7&height=230&section=header&text=SALAH%20EDDINE%20LAMGAMATE&fontSize=40&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Web%20Applications%20%C2%B7%20Microservices%20%C2%B7%20Security&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Salah Eddine Lamgamate — Full-Stack Developer focused on web applications, microservices and security" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&lines=Self-taught+Full-Stack+Developer;Laravel+%C2%B7+React+%C2%B7+Node.js+%C2%B7+Docker;Turning+ideas+into+clean+web+applications;Learn+%E2%86%92+Build+%E2%86%92+Refine+%E2%86%92+Repeat" alt="Typing animation: Self-taught Full-Stack Developer · Laravel · React · Node.js · Docker" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&lines=Self-taught+Full-Stack+Developer;Web+Applications+%C2%B7+Microservices+%C2%B7+Security;Always+learning.+Always+building.;Learn+%E2%86%92+Build+%E2%86%92+Refine+%E2%86%92+Repeat" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=0284C7&center=true&vCenter=true&width=720&lines=Self-taught+Full-Stack+Developer;Web+Applications+%C2%B7+Microservices+%C2%B7+Security;Always+learning.+Always+building.;Learn+%E2%86%92+Build+%E2%86%92+Refine+%E2%86%92+Repeat" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=0284C7&center=true&vCenter=true&width=720&lines=Self-taught+Full-Stack+Developer;Web+Applications+%C2%B7+Microservices+%C2%B7+Security;Always+learning.+Always+building.;Learn+%E2%86%92+Build+%E2%86%92+Refine+%E2%86%92+Repeat" alt="Typing animation: Self-taught Full-Stack Developer · Web Applications · Microservices · Security" />
+</picture>
 
 <a href="https://github.com/LAMGAMATE"><img src="https://img.shields.io/badge/Full--Stack%20Developer-6366F1?style=for-the-badge" alt="Full-Stack Developer" /></a> <a href="https://github.com/LAMGAMATE?tab=repositories"><img src="https://img.shields.io/badge/Open%20to-Collaboration-A855F7?style=for-the-badge" alt="Open to collaboration" /></a> <img src="https://komarev.com/ghpvc/?username=LAMGAMATE&label=Profile%20Views&color=0EA5E9&style=for-the-badge" alt="Profile views" />
 
@@ -16,14 +20,14 @@
 
 I'm **Salah Eddine Lamgamate**, a self-taught **Full-Stack Developer** who enjoys turning ideas into clean, reliable and genuinely useful web applications. I like owning the whole picture — from database design and secure APIs to responsive interfaces that feel effortless to use.
 
-Most of what I know comes from building, breaking and rebuilding real projects. I care about **clear architecture, thoughtful UX and shipping things that actually work** — and I'm always learning something new along the way.
+I'm focused on **web applications in general**, **microservices architecture** and **security** — and I'm always exploring more, from system design and clean architecture to cloud, DevOps and whatever helps me build better software. Most of what I know comes from building, breaking and rebuilding real projects, and I care about **clear architecture, thoughtful UX and shipping things that actually work**.
 
 ```ts
 const salah = {
   role:      "Full-Stack Developer",
-  focus:     ["Web Applications", "E-commerce", "Microservices"],
-  stack:     ["Laravel", "React", "Node.js", "Docker"],
-  exploring: ["Scalable backend architecture", "Dockerized microservices"],
+  focus:     ["All Web Applications", "Microservices", "Security", "Clean Architecture"],
+  stack:     ["Laravel", "React", "Node.js", "Docker", "RabbitMQ"],
+  exploring: ["Cloud & DevOps", "System Design", "Secure APIs", "New technologies"],
   openTo:    ["Collaboration", "Feedback", "Interesting problems"],
   motto:     "Learn → Build → Refine → Repeat",
 };
@@ -34,7 +38,11 @@ const salah = {
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,js,react,nodejs,express,mysql,mongodb,docker,rabbitmq,git,github,tailwind,html,css,python,vite,npm&theme=dark&perline=9" alt="PHP, Laravel, JavaScript, React, Node.js, Express, MySQL, MongoDB, Docker, RabbitMQ, Git, GitHub, Tailwind CSS, HTML, CSS, Python, Vite and npm" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php%2Claravel%2Cjs%2Creact%2Cnodejs%2Cexpress%2Cmysql%2Cmongodb%2Cdocker%2Crabbitmq%2Cgit%2Cgithub%2Ctailwind%2Chtml%2Ccss%2Cpython%2Cvite%2Cnmp&theme=dark&perline=9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php%2Claravel%2Cjs%2Creact%2Cnodejs%2Cexpress%2Cmysql%2Cmongodb%2Cdocker%2Crabbitmq%2Cgit%2Cgithub%2Ctailwind%2Chtml%2Ccss%2Cpython%2Cvite%2Cnmp&theme=light&perline=9" />
+    <img src="https://skillicons.dev/icons?i=php%2Claravel%2Cjs%2Creact%2Cnodejs%2Cexpress%2Cmysql%2Cmongodb%2Cdocker%2Crabbitmq%2Cgit%2Cgithub%2Ctailwind%2Chtml%2Ccss%2Cpython%2Cvite%2Cnmp&theme=light&perline=9" alt="PHP, Laravel, JavaScript, React, Node.js, Express, MySQL, MongoDB, Docker, RabbitMQ, Git, GitHub, Tailwind CSS, HTML, CSS, Python, Vite and npm" />
+  </picture>
 </p>
 
 | Layer | Tools & Technologies |
@@ -51,19 +59,27 @@ const salah = {
 
 - **Learn by building** — I turn curiosity into real, working software.
 - **Think end to end** — from data models and secure APIs to the final pixel.
-- **Keep it clean** — readable code, clear structure and thoughtful UX.
-- **Stay curious** — there is always a better way to build something.
+- **Design for security** — secure defaults, clean architecture and maintainable code.
+- **Stay curious** — web apps, microservices, cloud, security and everything in between.
 
 ---
 
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LAMGAMATE&theme=github_dark" width="100%" alt="GitHub contribution overview" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LAMGAMATE&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LAMGAMATE&theme=github" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LAMGAMATE&theme=github" width="100%" alt="GitHub contribution overview" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LAMGAMATE&layout=compact&langs_count=5&hide_border=true&border_radius=12&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&card_width=420" width="460" alt="Most used languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=LAMGAMATE&layout=compact&langs_count=5&hide_border=true&border_radius=12&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&card_width=420" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=LAMGAMATE&layout=compact&langs_count=5&hide_border=true&border_radius=12&bg_color=FFFFFF&title_color=0EA5E9&text_color=24292F&card_width=420" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LAMGAMATE&layout=compact&langs_count=5&hide_border=true&border_radius=12&bg_color=FFFFFF&title_color=0EA5E9&text_color=24292F&card_width=420" width="460" alt="Most used languages" />
+  </picture>
 </p>
 
 ---
